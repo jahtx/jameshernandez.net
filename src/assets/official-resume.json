@@ -2,22 +2,24 @@
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
   "basics": {
     "name": "James A. Hernandez",
-    "label": "Lead Product Design Engineer (UX)",
+    "label": "Senior Product Designer & Design Engineer",
     "image": "",
     "email": "social@jahtx.com",
     "phone": "",
     "url": "https://jameshernandez.net",
-    "summary": "Lead UX and product designer specializing in complex enterprise applications, financial services, and regulated environments. Experienced in end-to-end experience design, user research, workflow optimization, and design systems. Collaborates with product leaders, engineers, and stakeholders to align business objectives with user needs. Combines design leadership, front-end expertise, and AI-assisted prototyping to accelerate delivery.",
+    "summary": "Senior product designer and design engineer specializing in complex enterprise applications, data-intensive workflows, and regulated digital products. Combines end-to-end product design, systems thinking, user research, interaction design, and front-end engineering to translate complicated business and technical requirements into intuitive experiences. Experienced in establishing design practices, developing scalable design systems, and leading cross-functional initiatives from discovery through implementation. Uses AI-assisted workflows and functional React prototypes to accelerate exploration, validate product behavior, and bridge the gap between design and engineering. Brings experience across insurance, financial services, healthcare operations, government technology, and geospatial applications.",
     "location": {
       "countryCode": "US",
       "address": "United States"
     },
     "coreStrengths": [
-      "Enterprise UX and Product Design",
-      "Complex Workflows and Information Architecture",
-      "Design Systems and Interactive Prototyping",
-      "Front-end Engineering with React and TypeScript",
-      "AI-Assisted Design and Development"
+      "Enterprise Product Design & Systems Thinking",
+      "Research, Discovery & Complex Workflow Design",
+      "Design Systems & Component Libraries",
+      "Interaction Design & Functional Prototyping",
+      "React & TypeScript Front-End Engineering",
+      "AI Product Design & AI-Assisted Development",
+      "Cross-Functional Design Leadership"
     ],
     "profiles": [
       {
@@ -36,121 +38,136 @@
     {
       "name": "EthosRisk",
       "position": "Lead Product Design Engineer",
-      "startDate": "2024-08-01",
-      "endDate": "2026-04-30",
+      "startDate": "2024-08",
+      "endDate": "2026-05-15",
       "startDateClean": "Aug 2024",
-      "endDateClean": "Apr 2026",
-      "highlights": [
-        "Served as the sole UX and product designer for SightLine, an enterprise platform supporting insurance investigations and medical case management.",
-        "Led discovery, workflow analysis, information architecture, and interaction design for case management, scheduling, administration, and client-facing workflows.",
-        "Collaborated with product owners and engineers to modernize legacy interfaces and develop reusable UI patterns.",
-        "Created functional React and TypeScript prototypes using Mantine and Storybook; applied AI-assisted tools to speed design exploration and prototyping."
-      ],
+      "endDateClean": "May 2026",
+      "location": "San Antonio, Texas (Remote)",
       "url": "",
-      "location": "San Antonio, Texas (Remote)"
+      "highlights": [
+        "Served as the sole UX and product designer for SightLine, an enterprise platform supporting insurance investigations, medical case management, scheduling, and client operations; established foundational design practices and reusable standards.",
+        "Led stakeholder workshops, user research, requirements discovery, workflow modeling, interaction design, and implementation support across case intake, search, administration, authentication, and client-facing experiences.",
+        "Designed a multi-calendar investigator Scheduler incorporating availability, skills, geographic proximity, capacity, PTO, and conflict detection; created a functional React prototype to validate complex interactions and business rules with stakeholders and engineers.",
+        "Redesigned the Medical Case Management experience around nurse case manager workflows, clarifying dependencies among activities, assignments, timesheets, and billing records; approved designs were developed into working software.",
+        "Designed Ethos Pathfinder, an AI-assisted claims evaluation and decision-support interface, organizing policy analysis, fraud indicators, findings, and prioritized investigative recommendations into a clear information hierarchy.",
+        "Established Figma libraries, design tokens, typography, grids, and reusable patterns aligned with Mantine, React, TypeScript, and Storybook; used AI-assisted research synthesis, documentation, and prototyping to accelerate exploration."
+      ]
     },
     {
       "name": "Kforce (USAA / Noblr)",
       "position": "Senior User Experience Designer",
-      "startDate": "2022-11-01",
-      "endDate": "2023-11-30",
+      "startDate": "2022-11",
+      "endDate": "2023-11",
       "startDateClean": "Nov 2022",
       "endDateClean": "Nov 2023",
-      "highlights": [
-        "Served as the sole product designer for Noblr, an auto insurance company acquired by USAA.",
-        "Designed mobile and responsive web experiences for policy purchases, claims, policy changes, driver and vehicle management, and account security.",
-        "Produced user flows, wireframes, high-fidelity prototypes, and reusable components in Figma and Sketch in collaboration with product and engineering teams."
-      ],
+      "location": "San Antonio, Texas (Remote)",
       "url": "",
-      "location": "San Antonio, Texas (Remote)"
+      "highlights": [
+        "Served as the sole dedicated product designer for Noblr, a usage-based auto insurer acquired by USAA, extending its product language across native iOS, Android, and responsive web experiences.",
+        "Translated complex underwriting, regulatory, and state-specific requirements into purchase, claims, coverage-change, policy endorsement, and vehicle and driver management workflows.",
+        "Modeled end-to-end interactions, system responses, decision branches, error states, interruptions, and recovery paths, giving product, legal, and engineering teams a shared behavioral specification.",
+        "Designed authentication and identity-verification experiences covering Face ID, passwords, two-factor authentication, biometrics, and fallback scenarios.",
+        "Created high-fidelity designs and reusable components in Figma and Sketch, benchmarked competing insurance experiences, and collaborated with executive, legal, product, and engineering stakeholders through review and handoff."
+      ]
     },
     {
       "name": "Outside Analytics",
       "position": "Senior Software Engineer",
-      "startDate": "2021-06-01",
-      "endDate": "2022-06-30",
+      "startDate": "2021-06",
+      "endDate": "2022-06",
       "startDateClean": "Jun 2021",
       "endDateClean": "Jun 2022",
-      "highlights": [
-        "Developed React and TypeScript interfaces for a geospatial application visualizing satellite data and paths on a global map.",
-        "Implemented map controls, layers, path visibility, and saved locations using REST and Socket.IO integrations.",
-        "Combined front-end development and interface design for complex data visualization workflows."
-      ],
+      "location": "Denver, Colorado (Remote)",
       "url": "https://outsideanalytics.com",
-      "location": "San Antonio, Texas Area"
+      "highlights": [
+        "Designed and developed front-end functionality for a secure browser-based geospatial visualization platform supporting U.S. Space Force and NORAD-related operations using React, JavaScript, and Cesium.",
+        "Implemented synchronized table and map interactions, satellite-path visibility, weather layers, and saved-location workflows to make dense operational data easier to explore.",
+        "Diagnosed complex interface defects across interconnected repositories and API-driven data flows using browser developer tools, while improving CSS and front-end maintainability."
+      ]
     },
     {
-      "name": "Insight Global",
-      "position": "Frontend Developer/Designer",
-      "startDate": "2018-09-30",
-      "endDate": "2020-10-31",
-      "startDateClean": "2018",
-      "endDateClean": "2020",
-      "highlights": [
-        "Designed and developed web and mobile experiences for U.S. Department of Education student loan services, including loan simulations and forgiveness applications.",
-        "Partnered with UX teams to translate designs into responsive interfaces using Angular, Bootstrap, and REST APIs.",
-        "Modernized a U.S. Air Force promotions application, replacing its legacy Silverlight interface with React and Redux.",
-        "Improved usability through reusable UI components and supported team development practices, including Git version control."
-      ],
+      "name": "Insight Global (Diligent Consulting / Accenture)",
+      "position": "User Experience Designer",
+      "startDate": "2018-10",
+      "endDate": "2020-10",
+      "startDateClean": "Oct 2018",
+      "endDateClean": "Oct 2020",
+      "location": "San Antonio, Texas",
       "url": "https://www.linkedin.com/company/insight-global/",
-      "location": "San Antonio, Texas Area"
+      "highlights": [
+        "Helped modernize a U.S. Air Force promotion-board application from Microsoft Silverlight to React and JavaScript, implementing data-intensive candidate management, scoring, ballot, and board workflows.",
+        "Assumed ongoing interface design and implementation responsibilities following the original consultancy’s departure, working within established code-review and secure development processes.",
+        "Supported responsive web development for the U.S. Department of Education federal student-aid platform within distributed Agile teams and gained experience with Angular and enterprise service integration."
+      ]
     },
     {
-      "name": "Ampcus Inc",
-      "position": "User Experience Designer, Front-end Engineer",
-      "startDate": "2016-12-31",
-      "endDate": "2017-12-31",
-      "startDateClean": "2016",
-      "endDateClean": "2017",
-      "highlights": [
-        "Led UX design for Randolph-Brooks Federal Credit Union, from requirements gathering and research through implementation.",
-        "Analyzed usage metrics and user feedback to prioritize design improvements.",
-        "Created wireframes, evaluated user flows, and designed landing-page interfaces.",
-        "Developed reusable front-end templates and interfaces using Sass and JavaScript."
-      ],
+      "name": "Ampcus Inc. (Randolph-Brooks Federal Credit Union)",
+      "position": "User Experience Designer / Front-End Developer",
+      "startDate": "2016-01",
+      "endDate": "2017-02",
+      "startDateClean": "Jan 2016",
+      "endDateClean": "Feb 2017",
+      "location": "San Antonio, Texas",
       "url": "https://www.ampcus.com/",
-      "location": "San Antonio, Texas Area"
+      "highlights": [
+        "Led UX strategy and front-end implementation for the redesign of a 1,000+ page public financial-services website, using analytics, content analysis, and stakeholder priorities to focus on approximately 10 core pages and reusable page families.",
+        "Established an end-to-end design process and modular responsive page system for banking and lending products, balancing member needs, brand standards, disclosures, and accessibility requirements.",
+        "Built reusable Sitefinity-ready templates and a documented front-end workflow using Bootstrap, Sass, JavaScript, Nunjucks, Gulp, and Git, designing toward Section 508 accessibility requirements."
+      ]
     },
     {
       "name": "Visage Collaborative, Inc.",
-      "position": "Founding User Experience Designer and Developer",
-      "startDate": "2014-12-31",
-      "endDate": "2015-12-31",
-      "startDateClean": "2014",
+      "position": "UX Designer and Front-End Developer",
+      "startDate": "2014-04",
+      "endDate": "2015",
+      "startDateClean": "Apr 2014",
       "endDateClean": "2015",
+      "location": "San Antonio, Texas",
+      "url": "",
       "highlights": [
-        "Co-founded a small design and development consultancy and led design engagements for early clients.",
-        "Managed web application projects and contributed as a lead developer.",
-        "Maintained production hosting environments on AWS and Azure.",
-        "Led client engagement and business operations, including contractor utilization and accounting."
-      ],
-      "url": "https://visagecollaborative.com/",
-      "location": "San Antonio, Texas Area"
+        "Contributed UX, web design, mobile concepts, and technical implementation for an early-stage digital consultancy.",
+        "Configured web hosting and open-source applications using Linux, Git, Drupal, WordPress, and MySQL; developed campaign messaging and visual concepts for a local retail client."
+      ]
     },
     {
       "name": "USAA",
-      "position": "Creative Designer I",
-      "startDate": "2010-12-31",
-      "endDate": "2014-12-31",
-      "startDateClean": "2010",
-      "endDateClean": "2014",
-      "highlights": [
-        "Designed web and mobile experiences, including an internal Enterprise Correspondence Tool for postal and digital member communications.",
-        "Created functional HTML, CSS, and JavaScript wireframes and collaborated with Java developers.",
-        "Worked on mobile app interfaces and implemented A/B tests."
-      ],
+      "position": "Creative Designer I (UX & Front-End Design)",
+      "startDate": "2010-10",
+      "endDate": "2014-04",
+      "startDateClean": "Oct 2010",
+      "endDateClean": "Apr 2014",
+      "location": "San Antonio, Texas",
       "url": "https://www.linkedin.com/company/usaa/",
-      "location": "San Antonio, Texas Area"
+      "highlights": [
+        "Designed customer and employee experiences across property and casualty insurance, including claims, servicing, procurement, and regulated communications for web and mobile channels.",
+        "Designed the end-to-end workflow for a multichannel customer communications platform supporting controlled templates and delivery through email, text, mobile, and physical mail.",
+        "Created functional HTML and JavaScript prototypes and explored an ESRI-based geospatial insurance risk visualization concept; collaborated with engineers and stakeholders through usability, accessibility, compliance, and implementation reviews."
+      ]
+    },
+    {
+      "name": "Andersen Consulting / Accenture",
+      "position": "Proposal Communications and Digital Design Specialist",
+      "startDate": "1997",
+      "endDate": "2005",
+      "startDateClean": "1997",
+      "endDateClean": "2005",
+      "location": "",
+      "url": "",
+      "highlights": [
+        "Progressed from proposal writing and editing into executive communications, visual design, multimedia, data visualization, and internal application design for large outsourcing engagements.",
+        "Coordinated three contract graphics professionals, produced executive materials for multimillion-dollar pursuits, and designed an internal metrics dashboard for Ericsson.",
+        "Created an employee transition website for the Avaya outsourcing engagement and developed internal web and Lotus-based workflow applications."
+      ]
     }
   ],
   "volunteer": [],
   "education": [
     {
       "institution": "Texas State University",
-      "area": "",
-      "studyType": "",
-      "startDate": "1992-12-31",
-      "endDate": "1997-12-31",
+      "area": "Political Science",
+      "studyType": "Bachelor of Liberal Arts",
+      "startDate": "1992",
+      "endDate": "1997",
       "score": "",
       "courses": []
     }
@@ -160,69 +177,102 @@
   "publications": [],
   "skills": [
     {
-      "name": "UX & Product Design",
+      "name": "Product Design & UX",
       "keywords": [
-        "Product Design",
+        "Product Strategy",
         "Enterprise UX",
-        "User Research",
         "Interaction Design",
         "Information Architecture",
-        "Workflow Design",
-        "Journey Mapping",
-        "Wireframing",
-        "Prototyping",
-        "Usability Testing",
-        "Accessibility",
-        "Design Systems",
-        "Stakeholder Collaboration"
+        "Systems Thinking",
+        "Complex Workflow Design",
+        "Mobile and Responsive Design",
+        "Accessibility"
       ]
     },
     {
-      "name": "Design & Prototyping Tools",
+      "name": "Research & Design Leadership",
       "keywords": [
-        "Figma",
-        "Sketch",
-        "Adobe Creative Cloud",
-        "Affinity Publisher",
-        "Storybook"
+        "User Research",
+        "Stakeholder Interviews",
+        "Discovery Workshops",
+        "Requirements Analysis",
+        "Research Synthesis",
+        "Journey Mapping",
+        "Competitive Analysis",
+        "Usability Testing",
+        "Cross-Functional Collaboration",
+        "Agile Product Development"
       ]
     },
     {
-      "name": "Front-End Technologies",
+      "name": "Design Systems & Prototyping",
+      "keywords": [
+        "Design Systems",
+        "Design Tokens",
+        "Component Libraries",
+        "Wireframing",
+        "High-Fidelity Prototyping",
+        "Functional React Prototypes",
+        "Figma",
+        "Figma Make",
+        "Sketch",
+        "Miro",
+        "Storybook",
+        "Adobe Creative Cloud"
+      ]
+    },
+    {
+      "name": "Front-End Engineering",
       "keywords": [
         "React",
         "TypeScript",
         "JavaScript",
-        "HTML5",
-        "CSS3",
+        "HTML",
+        "CSS",
         "Sass",
         "Redux",
         "React Router",
         "TanStack Query",
         "Axios",
-        "Angular",
-        "Bootstrap",
         "Mantine",
-        "Material UI (MUI)"
+        "Material UI (MUI)",
+        "Bootstrap",
+        "Angular",
+        "Cesium"
+      ]
+    },
+    {
+      "name": "AI Product Design & Development",
+      "keywords": [
+        "AI Decision-Support Interfaces",
+        "AI-Assisted Research Synthesis",
+        "AI-Assisted Prototyping",
+        "Spec-Driven Development",
+        "Kiro",
+        "Claude Code",
+        "Cursor",
+        "GitHub Copilot",
+        "ChatGPT",
+        "Claude"
       ]
     },
     {
       "name": "Development Tools & Platforms",
       "keywords": [
         "Git",
+        "GitHub",
         "GitLab",
         "VS Code",
         "Vite",
         "Node.js",
+        "npm",
+        "Nx",
         "REST APIs",
-        "Socket.IO",
+        "Chrome DevTools",
+        "Docker",
         "AWS",
         "Azure"
       ]
-    },
-    {
-      "name": "AI-Assisted Design & Development",
-      "keywords": ["Kiro", "Claude Code", "Cursor", "GitHub Copilot", "ChatGPT"]
     }
   ],
   "languages": [
@@ -232,12 +282,7 @@
     }
   ],
   "interests": [],
-  "references": [
-    {
-      "name": "óscar gutiérrez jr.",
-      "reference": "James was valued as a user interface designer at USAA.  He was constantly researching best design and development practices in XHTML, CSS, and JavaScript.  He would frequently skip lunch to read books such as PPK on JavaScript, among others.  James will be missed."
-    }
-  ],
+  "references": [],
   "projects": [],
   "meta": {
     "version": "v1.0.0",

@@ -1,33 +1,214 @@
+// Résumé page styles. Everything is scoped under .resume-page.
+// Shared editorial typography lives in styles/site-specific/editorial.scss.
 @import 'styles/dominant/bootstrap-custom.scss';
 @import 'styles/variables/gatsby-template.scss';
 
-.job {
-  border: 1px solid var(--secondary-contrast-color);
-  border-radius: 0.7rem;
-  padding: 1rem 1rem 0 1rem;
-  &:last-child {
+.resume-page {
+  font-size: 1rem;
+  line-height: 1.6;
+  padding-bottom: 3rem;
+
+  .resume-breadcrumb ol.breadcrumb {
+    padding: 1rem 0 0.5rem 0;
+  }
+
+  // Header
+  .resume-header {
+    padding: 1.5rem 0 2rem 0;
+    @include media-breakpoint-up(md) {
+      padding: 2.5rem 0 2.5rem 0;
+    }
+  }
+  .resume-header-rule {
     margin-bottom: 2rem;
+    @include media-breakpoint-up(md) {
+      margin-bottom: 3rem;
+    }
+  }
+
+  .resume-header .editorial-lead {
+    max-width: none; // span the full content width
+  }
+  .resume-links {
+    margin-top: 1.25rem;
+    ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.5rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    a {
+      font-size: 0.9375rem;
+      font-weight: 500;
+      color: var(--editorial-accent);
+      text-decoration: underline;
+      text-decoration-style: solid;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.25em;
+      &:hover {
+        text-decoration-thickness: 2px;
+      }
+    }
+  }
+
+  // Sections
+  .resume-section + .resume-section {
+    margin-top: 3rem;
+  }
+
+  // Employment entries: continuous layout separated by hairlines
+  .resume-job {
+    & + .resume-job {
+      margin-top: 2rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--line-utility);
+    }
+    &__meta {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      margin-top: 0.5rem;
+      @include media-breakpoint-up(lg) {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 1.5rem;
+      }
+    }
+    &__company {
+      font-size: 1.125rem; // 18px
+      font-weight: 500;
+      line-height: 1.4;
+      margin: 0;
+    }
+    &__location {
+      margin-top: 0.125rem;
+    }
+    &__dates {
+      font-size: 0.9375rem; // 15px
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    &__highlights {
+      margin: 1rem 0 0 0;
+      padding-left: 1.25rem;
+      li {
+        padding-left: 0.25rem;
+      }
+      li + li {
+        margin-top: 0.5rem;
+      }
+    }
+  }
+
+  // Sidebar
+  .resume-sidebar {
+    font-size: 0.875rem; // 14px
+    line-height: 1.6;
+    p {
+      margin: 0.25rem 0 0 0;
+    }
+    .editorial-metadata {
+      margin-top: 0.25rem;
+    }
+  }
+  .resume-group + .resume-group {
+    margin-top: 1.5rem;
+  }
+  .resume-tools {
+    p {
+      line-height: 1.7;
+    }
+    .resume-group + .resume-group {
+      margin-top: 2rem;
+    }
+  }
+  .resume-plain-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    li + li {
+      margin-top: 0.5rem;
+    }
   }
 }
-.resume-section {
-  margin-top: 2rem;
-  &:last-of-type {
-    margin-bottom: 2rem;
+
+// Print: hide site chrome, light palette, avoid splitting entries
+@media print {
+  body:has(.resume-page),
+  body.dark:has(.resume-page) {
+    --primary-contrast-color: #000;
+    --primary-background: #fff;
+    --editorial-accent: #0b5e6d;
+    --editorial-muted: #333;
+    --line-utility: #bbb;
+    background: #fff !important;
+    color: #000;
   }
-}
-.clientSection {
-  padding-bottom: 0.2rem;
-  &:not(:first-child) {
-    border-top: 1px solid grey;
-    padding-top: 1rem;
+  body:has(.resume-page) {
+    .WideTopBannerExpanded,
+    .footerBack,
+    .resume-breadcrumb,
+    .resume-links {
+      display: none !important;
+    }
+    .outermostWrapper,
+    .mainChildrenArea {
+      background: #fff;
+      color: #000;
+      min-height: 0;
+    }
   }
-}
-.listSection {
-  flex-direction: column;
-  @include media-breakpoint-up(sm) {
-    flex-direction: row;
-  }
-  &__box {
-    width: 100%;
+  .resume-page {
+    max-width: none;
+    padding-inline: 0;
+    font-size: 11pt;
+    .resume-header {
+      padding-top: 0;
+    }
+    .editorial-display {
+      font-size: 28pt;
+    }
+    .editorial-subtitle {
+      font-size: 14pt;
+    }
+    // Keep two columns on paper. Floats (not flex) so a long column can
+    // break across pages instead of moving whole to the next page.
+    .resume-columns {
+      display: block;
+      &::after {
+        content: '';
+        display: table;
+        clear: both;
+      }
+      > * {
+        float: left;
+        width: 66.66667%;
+        &:last-child {
+          float: right;
+          width: 33.33333%;
+        }
+      }
+    }
+    // Whole entries can exceed the space left on a page, so only keep the
+    // heading block and individual bullets together
+    .resume-group,
+    .resume-job__highlights li {
+      break-inside: avoid;
+    }
+    .editorial-content-heading,
+    .resume-job__meta {
+      break-after: avoid;
+    }
+    .editorial-section-heading {
+      break-after: avoid;
+    }
+    a {
+      color: #000;
+      text-decoration: none;
+    }
   }
 }

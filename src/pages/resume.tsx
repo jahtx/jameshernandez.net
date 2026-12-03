@@ -7,6 +7,7 @@ import './resume.scss';
 interface WorkItem {
   name?: string;
   position?: string;
+  location?: string;
   startDateClean?: string;
   endDateClean?: string;
   highlights?: string[];
@@ -25,8 +26,15 @@ interface SkillCategory {
   keywords?: string[];
 }
 
+interface ProfileItem {
+  network?: string;
+  url?: string;
+}
+
 interface ResumeData {
   basics: {
+    name?: string;
+    profiles?: ProfileItem[];
     label?: string;
     summary?: string;
     coreStrengths?: string[];
@@ -38,8 +46,6 @@ interface ResumeData {
 
 const resumeData = resumeFile as ResumeData;
 
-const getYear = (date?: string): string => (date ? date.slice(0, 4) : '');
-
 const joinDates = (start?: string, end?: string): string =>
   [start, end].filter(Boolean).join(' - ');
 
@@ -47,37 +53,54 @@ const ResumePage: React.FC<PageProps> = () => {
   const { basics } = resumeData;
   const work = resumeData.work ?? [];
   const education = resumeData.education ?? [];
+  const linkedInUrl = basics.profiles?.find(
+    (profile) => profile.network === 'LinkedIn',
+  )?.url;
   const skills = (resumeData.skills ?? []).filter(
     (skill) => skill.name && skill.keywords?.length,
   );
 
   return (
     <WideLayout>
-      <div className="container-wide">
-        {/* Breadcrumb and page title */}
-        <Breadcrumb>
+      <div className="container-wide resume-page">
+        {/* Breadcrumb */}
+        <Breadcrumb className="resume-breadcrumb">
           <Breadcrumb.Item href="/">Home</Breadcrumb.Item>
           <Breadcrumb.Item active>Résumé</Breadcrumb.Item>
         </Breadcrumb>
 
-        <hr className="m-0" />
+        {/* Professional header */}
+        <header className="resume-header">
+          <h1 className="editorial-display">{basics.name}</h1>
+          <p className="editorial-subtitle">{basics.label}</p>
+          <p className="editorial-lead">{basics.summary}</p>
 
-        <h1 className="pt-4">Résumé</h1>
+          <nav className="resume-links" aria-label="Related links">
+            <ul role="list">
+              {linkedInUrl && (
+                <li>
+                  <a href={linkedInUrl}>LinkedIn</a>
+                </li>
+              )}
+              <li>
+                <a href="/portfolio">Portfolio</a>
+              </li>
+            </ul>
+          </nav>
+        </header>
 
-        {/* Full-width professional summary */}
-        <section className="my-4">
-          <h2>{basics.label}</h2>
-          <p>{basics.summary}</p>
-        </section>
+        <hr className="editorial-divider resume-header-rule" />
 
         {/* Responsive two-column layout */}
-        <div className="row g-4">
+        <div className="row g-4 gx-md-5 resume-columns">
           {/* Left column */}
           <div className="col-12 col-md-8">
             {/* Professional experience */}
             {work.length > 0 && (
               <section className="resume-section">
-                <h2>Professional Experience</h2>
+                <h2 className="editorial-section-heading">
+                  Professional Experience
+                </h2>
 
                 {work.map((job) => {
                   const dates = joinDates(job.startDateClean, job.endDateClean);
@@ -85,25 +108,38 @@ const ResumePage: React.FC<PageProps> = () => {
                   const highlights = job.highlights ?? [];
 
                   return (
-                    <div
+                    <article
                       key={`${job.name}-${job.startDateClean}`}
-                      className="job mt-3"
+                      className="resume-job"
                     >
-                      <h3>{job.position}</h3>
+                      <h3 className="editorial-content-heading">
+                        {job.position}
+                      </h3>
 
-                      <h4 className="clean">
-                        {job.name}
-                        {dates && <> &nbsp;({dates})</>}
-                      </h4>
+                      <div className="resume-job__meta">
+                        <div className="resume-job__org">
+                          <h4 className="resume-job__company">{job.name}</h4>
+                          {job.location && (
+                            <p className="editorial-metadata resume-job__location">
+                              {job.location}
+                            </p>
+                          )}
+                        </div>
+                        {dates && (
+                          <p className="editorial-metadata resume-job__dates">
+                            {dates}
+                          </p>
+                        )}
+                      </div>
 
                       {highlights.length > 0 && (
-                        <ul>
+                        <ul className="resume-job__highlights">
                           {highlights.map((highlight, index) => (
                             <li key={index}>{highlight}</li>
                           ))}
                         </ul>
                       )}
-                    </div>
+                    </article>
                   );
                 })}
               </section>
@@ -111,13 +147,13 @@ const ResumePage: React.FC<PageProps> = () => {
           </div>
 
           {/* Right column */}
-          <aside className="col-12 col-md-4">
+          <aside className="col-12 col-md-4 resume-sidebar">
             {/* Core strengths */}
             {!!basics.coreStrengths?.length && (
-              <section className="resume-section mb-4">
-                <h2>Core Strengths</h2>
+              <section className="resume-section">
+                <h2 className="editorial-section-heading">Core Strengths</h2>
 
-                <ul>
+                <ul className="resume-plain-list" role="list">
                   {basics.coreStrengths.map((coreStrength) => (
                     <li key={coreStrength}>{coreStrength}</li>
                   ))}
@@ -127,12 +163,16 @@ const ResumePage: React.FC<PageProps> = () => {
 
             {/* Tools and technologies */}
             {skills.length > 0 && (
-              <section className="resume-section mb-4">
-                <h2>Tools &amp; Technologies</h2>
+              <section className="resume-section resume-tools">
+                <h2 className="editorial-section-heading">
+                  Tools &amp; Technologies
+                </h2>
 
                 {skills.map((skill) => (
-                  <div key={skill.name} className="mt-3">
-                    <h3>{skill.name}</h3>
+                  <div key={skill.name} className="resume-group">
+                    <h3 className="editorial-content-heading editorial-content-heading--small">
+                      {skill.name}
+                    </h3>
                     <p>{skill.keywords?.join(', ')}</p>
                   </div>
                 ))}
@@ -141,26 +181,21 @@ const ResumePage: React.FC<PageProps> = () => {
 
             {/* Education */}
             {education.length > 0 && (
-              <section className="resume-section mb-4">
-                <h2>Education</h2>
+              <section className="resume-section">
+                <h2 className="editorial-section-heading">Education</h2>
 
                 {education.map((item, index) => {
                   const credential = [item.studyType, item.area]
                     .filter(Boolean)
                     .join(', ');
 
-                  const dates = joinDates(
-                    getYear(item.startDate),
-                    getYear(item.endDate),
-                  );
-
                   return (
-                    <div key={index} className="mt-3">
-                      <h3>{item.institution}</h3>
+                    <div key={index} className="resume-group">
+                      <h3 className="editorial-content-heading editorial-content-heading--small">
+                        {item.institution}
+                      </h3>
 
-                      {credential && <p className="mb-1">{credential}</p>}
-
-                      {dates && <p className="mb-1">{dates}</p>}
+                      {credential && <p>{credential}</p>}
                     </div>
                   );
                 })}

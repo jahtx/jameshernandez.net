@@ -87,6 +87,14 @@ $DARKMODE_Tertiary-bckg: $gray-700;
 
 $standard-brightness: brightness(110%);
 
+// EDITORIAL ACCENTS (contrast-checked)
+// light: #0b5e6d on #f8f9fa is about 7:1; dark: #3fa9bd on #15202b is about 6:1
+// (the base brand teal #108599 is only about 4.1:1 on the light background)
+$LIGHTMODE_editorial-accent: $jameshernandez-dark-teal;
+$DARKMODE_editorial-accent: #3fa9bd;
+$LIGHTMODE_editorial-muted: $gray-700;
+$DARKMODE_editorial-muted: $gray-500;
+
 // Apply throughout all SCSS
 
 :root {
@@ -107,6 +115,8 @@ $standard-brightness: brightness(110%);
   --icon-brightness-hover: brightness(300%);
   --brightness-hover: brightness(110%);
   --line-utility: #{$gray-300};
+  --editorial-accent: #{$LIGHTMODE_editorial-accent};
+  --editorial-muted: #{$LIGHTMODE_editorial-muted};
   --drop-shadow: #{$allAround-x-DropShadow-color};
   --box-shadow: 0 10px 13px var(--drop-shadow);
   --topBanner-back: #{$LIGHTMODE_Primary-bckg};
@@ -140,6 +150,8 @@ body.dark {
   --icon-brightness-hover: brightness(70%);
   --brightness-hover: brightness(70%);
   --line-utility: #{$gray-800};
+  --editorial-accent: #{$DARKMODE_editorial-accent};
+  --editorial-muted: #{$DARKMODE_editorial-muted};
   --drop-shadow: rgba(0, 0, 0, 0);
   // --box-shadow: 0 0.3rem 0.3rem $gray-600;
   --box-shadow: 0 10px 13px var(--drop-shadow);

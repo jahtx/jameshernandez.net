@@ -1,0 +1,76 @@
+// Editorial typography foundation (opt-in classes only).
+// Plain CSS apart from nesting; depends only on the theme custom properties
+// defined in variables/gatsby-template.scss (--editorial-accent, --editorial-muted,
+// --line-utility, --primary-contrast-color), so it ports to Astro unchanged.
+
+// Name / page title
+.editorial-display {
+  font-size: 2.25rem;
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin: 0;
+  @media (min-width: 768px) {
+    font-size: 3rem; // 48px
+  }
+}
+
+// Professional title under the display heading
+.editorial-subtitle {
+  font-size: 1.375rem;
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--editorial-accent);
+  margin: 0.5rem 0 0 0;
+  @media (min-width: 768px) {
+    font-size: 1.625rem; // 26px
+  }
+}
+
+// Intro paragraph with a comfortable line length
+.editorial-lead {
+  max-width: 44rem;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  margin: 1rem 0 0 0;
+}
+
+// Small uppercase section label (semantic h2)
+.editorial-section-heading {
+  font-size: 0.875rem; // 14px
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--editorial-accent);
+  margin: 0 0 1rem 0;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--line-utility);
+}
+
+// Entry heading (job title); --small for sidebar subsections
+.editorial-content-heading {
+  font-size: 1.375rem; // 22px
+  font-weight: 600;
+  line-height: 1.25;
+  margin: 0;
+  &--small {
+    font-size: 1rem; // 16px
+    line-height: 1.4;
+  }
+}
+
+// Dates and other secondary information
+.editorial-metadata {
+  font-size: 0.875rem; // 14px
+  line-height: 1.5;
+  color: var(--editorial-muted);
+  margin: 0;
+}
+
+.editorial-divider {
+  border: 0;
+  border-top: 1px solid var(--line-utility);
+  opacity: 1;
+  margin: 0;
+}
