@@ -30,6 +30,9 @@
 
       &__first {
         width: 30%;
+        @at-root .ethos-back {
+          background-image: url('images/sigma/ethos-back.jpg');
+        }
         @at-root .rbfcu-back {
           background-image: url('images/sigma/rb-back.jpg');
         }
