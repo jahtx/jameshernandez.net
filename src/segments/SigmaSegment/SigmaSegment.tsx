@@ -11,6 +11,13 @@ interface PortDataProps {
 
 const PortData: PortDataProps[] = [
   {
+    title: 'EthosRisk',
+    bestDescription:
+      'Modernized an enterprise platform for insurance investigations and medical management through workflow redesign, design system development, and a transition to React.',
+    slug: '/article/ethos-ux',
+    backImage: 'ethos-back',
+  },
+  {
     title: 'Noblr',
     bestDescription:
       'Noblr is a subsidary of USAA. They offer an insurance product that was unique to USAA and the industry at the time: paying only for the time you drive your car.',
