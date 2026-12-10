@@ -32,13 +32,6 @@ const PortData: PortDataProps[] = [
     backImage: 'rbfcu-back',
   },
   {
-    title: 'USAA',
-    bestDescription:
-      'In-house development of a web app allowed service representatives and executives to find and notify members in the path of a storm or other catastrophic event.',
-    slug: '/portfolio/usaaGeo',
-    backImage: 'usaa-back',
-  },
-  {
     title: 'Promotions Board for Military Branch',
     bestDescription:
       'Revamped a promotions application from legacy tech by replicating features and adding new requirements as specified by a promotions board. Applied a complete User Experience process in a SCRUM environment.',
