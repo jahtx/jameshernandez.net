@@ -37,8 +37,7 @@ export const portfolioProjects: PortfolioProject[] = [
     period: '2025–2026',
     description:
       'Modernizing enterprise medical case management workflows and interfaces.',
-    // TODO: dedicated article does not exist yet; links to the EthosRisk overview.
-    slug: '/article/ethos-ux',
+    slug: '/article/medical-case-management',
     thumbnail: ethosriskMcm,
     categories: ['Product Design', 'Enterprise Modernization'],
     featured: true,
