@@ -1,0 +1,70 @@
+// Portfolio page styles. Everything is scoped under .portfolio-page.
+// Shared editorial typography lives in styles/site-specific/editorial.scss.
+@import 'styles/dominant/bootstrap-custom.scss';
+@import 'styles/variables/gatsby-template.scss';
+
+.portfolio-page {
+  font-size: 1rem;
+  line-height: 1.6;
+  padding-bottom: 3rem;
+  overflow-wrap: anywhere;
+
+  .portfolio-breadcrumb ol.breadcrumb {
+    padding: 1rem 0 0.5rem 0;
+  }
+  .portfolio-header {
+    padding: 1.5rem 0 2rem 0;
+    @include media-breakpoint-up(md) {
+      padding: 2.5rem 0;
+    }
+  }
+  .portfolio-header-rule {
+    margin-bottom: 2rem;
+    @include media-breakpoint-up(md) {
+      margin-bottom: 3rem;
+    }
+  }
+  // Keep the row's negative gutter margins; only reset list styling.
+  .portfolio-grid {
+    list-style: none;
+    padding-left: 0;
+  }
+  .portfolio-earlier__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .portfolio-earlier {
+    margin-top: 4rem;
+    @include media-breakpoint-up(md) {
+      margin-top: 5rem;
+    }
+    &__item {
+      padding: 1rem 0;
+      & + & {
+        border-top: 1px solid var(--line-utility);
+      }
+    }
+    &__link {
+      font-size: 1.0625rem;
+      font-weight: 600;
+      color: var(--editorial-accent);
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.25em;
+      &:hover {
+        text-decoration-thickness: 2px;
+      }
+      &:focus-visible {
+        outline: 2px solid var(--editorial-accent);
+        outline-offset: 3px;
+      }
+    }
+    &__desc {
+      margin: 0.25rem 0 0 0;
+      font-size: 0.9375rem;
+      color: var(--editorial-muted);
+      max-width: 44rem;
+    }
+  }
+}

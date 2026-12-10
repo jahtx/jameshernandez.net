@@ -6,7 +6,7 @@ slug: ethos-ux
 featuredImage: ethos.jpg
 author: James A. Hernandez
 status: portfolio
-showTOC: false
+showTOC: true
 description: 'EthosRisk is an insurance risk management company providing investigative, medical management, and related services to insurance carriers and other organizations.'
 ---
 import H2ThemeWrapper from 'wrappers/H2ThemeWrapper';
