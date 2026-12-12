@@ -15,6 +15,7 @@ import SchedulerOverview from './scheduler-case-info.png';
 import SchedulerWorkflow from './scheduler-assignments.png';
 import SchedulerInteractions from './scheduler-resources.png';
 import SchedulerCalendar from './scheduler-calendar.png';
+import PrototypeCallout from 'components/PrototypeCallout';
 
 EthosRisk is an insurance risk management company providing investigative, medical management, and related services to insurance carriers and other organizations.
 <H2ThemeWrapper>Scheduler Redesign</H2ThemeWrapper>
@@ -24,6 +25,15 @@ The application needed to accommodate complex operational requirements, includin
 I led stakeholder discovery workshops to understand existing workflows, identify operational challenges, and establish requirements for the redesigned application. These findings were synthesized into documented design goals that guided the design process.
 Through an iterative design process, concepts were presented to operational users and stakeholders for feedback, refinement, and approval. A functional React prototype was subsequently developed to demonstrate the redesigned experience, its business logic, and its interactions.
 *The application shown below has been recreated for portfolio demonstration purposes using modified branding and fictional case data. The screenshots illustrate the redesigned workflows and user experience rather than the original production environment.*
+<PrototypeCallout
+eyebrow="INTERACTIVE PROTOTYPE"
+heading="Experience the Scheduler"
+description="Explore a functional implementation of the scheduling interface and its core workflows."
+buttonText="Launch Prototype"
+href="https://caseflow.jameshernandez.net"
+supportingText="Opens in a new tab · Demonstration environment"
+/>
+
 <H2ThemeWrapper>Case Information</H2ThemeWrapper>
 The Case Information screen serves as a centralized overview of the case, providing investigators, case managers, and other stakeholders with access to essential information. This includes subject details, client information, case objectives, injuries, and investigation instructions.
 This shared context helps ensure that everyone involved in the investigation understands the case requirements before resources are assigned and scheduled.

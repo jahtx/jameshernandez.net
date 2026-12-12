@@ -1,0 +1,71 @@
+// Prototype call-to-action. All rules scoped to .prototype-callout.
+.prototype-callout {
+  margin: 2rem 0;
+  padding: 1.5rem;
+  border: 1px solid var(--line-utility);
+  border-left: 4px solid var(--editorial-accent);
+  border-radius: 0.25rem;
+  background: var(--secondary-background);
+  @media (min-width: 768px) {
+    padding: 2rem;
+  }
+  // Reset the eyebrow's section-heading rule/spacing.
+  &__eyebrow {
+    margin: 0 0 0.5rem 0;
+    padding-bottom: 0;
+    border-bottom: 0;
+  }
+  &__heading {
+    font-size: 1.5rem;
+    margin: 0 0 0.5rem 0;
+    @media (min-width: 768px) {
+      font-size: 1.75rem;
+    }
+  }
+  &__description {
+    max-width: 38rem;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    margin: 0 0 1.25rem 0;
+  }
+  &__action {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+    @media (min-width: 576px) {
+      flex-direction: row;
+      align-items: center;
+      gap: 1rem;
+    }
+  }
+  &__button {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.25rem;
+    background: var(--editorial-accent);
+    color: var(--primary-background);
+    font-weight: 600;
+    line-height: 1.2;
+    text-decoration: none;
+    transition: filter 0.2s ease;
+    &:hover {
+      color: var(--primary-background);
+      text-decoration: none;
+      filter: brightness(1.12);
+    }
+    &:focus-visible {
+      color: var(--primary-background);
+      outline: 2px solid var(--editorial-accent);
+      outline-offset: 3px;
+    }
+  }
+  &__note {
+    margin: 0;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .prototype-callout__button {
+      transition: none;
+    }
+  }
+}
